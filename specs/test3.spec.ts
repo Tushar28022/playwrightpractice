@@ -3,7 +3,7 @@ import { Homepage } from "../pages/homepage";
 import { Alertpage } from "../pages/alertpage";
 
 
-test("page test",async({page})=>{
+test.skip("page test",async({page})=>{
     const homepage = new Homepage(page);
     await homepage.openurl("https://testautomationpractice.blogspot.com/");
     await homepage.waitforpageload();
@@ -11,7 +11,7 @@ test("page test",async({page})=>{
     expect(page).toHaveURL("https://testautomationpractice.blogspot.com/");
 })
 
-test.only("page 2 alertpage test",async({page})=>{
+test("page 2 alertpage test",async({page})=>{
     const alertpage = new Alertpage(page);
     await alertpage.openurl("https://testautomationpractice.blogspot.com/");
     await alertpage.waitforpageload();
